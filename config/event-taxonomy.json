@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "events": [
+    {
+      "name": "view_service",
+      "trigger": "A service detail page is viewed",
+      "parameters": [
+        "service_category",
+        "content_group"
+      ],
+      "key_event": false
+    },
+    {
+      "name": "form_start",
+      "trigger": "A user begins a lead form",
+      "parameters": [
+        "form_name"
+      ],
+      "key_event": false
+    },
+    {
+      "name": "generate_lead",
+      "trigger": "A valid lead submission is confirmed",
+      "parameters": [
+        "form_name",
+        "service_category"
+      ],
+      "key_event": true
+    },
+    {
+      "name": "click_to_call",
+      "trigger": "A telephone link is activated",
+      "parameters": [
+        "cta_location"
+      ],
+      "key_event": false
+    },
+    {
+      "name": "click_email",
+      "trigger": "An email link is activated",
+      "parameters": [
+        "cta_location"
+      ],
+      "key_event": false
+    }
+  ],
+  "privacy": "Never include PII or sensitive data in event names, parameters, URLs or page titles."
+}

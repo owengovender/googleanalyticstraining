@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A demonstration website for the OGCS analytics training programme.">
+  <title>OGCS Analytics Academy — Demo Site</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/consent.js" defer></script>
+  <script src="assets/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">OGCS Analytics Academy</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="service.html">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Training demonstration website</p>
+      <h1>Measure what matters. Improve what you learn.</h1>
+      <p>This sample site demonstrates a privacy-conscious GA4 event implementation for a service business.</p>
+      <a class="button" href="service.html" data-track-cta="home_hero">Explore the service</a>
+    </section>
+    <section class="content">
+      <h2>What this project teaches</h2>
+      <div class="cards">
+        <article><h3>Measurement</h3><p>Connect business objectives to events and key outcomes.</p></article>
+        <article><h3>Search intelligence</h3><p>Use Search Console to understand organic search visibility.</p></article>
+        <article><h3>Optimisation</h3><p>Use evidence to prioritise improvements to content and experience.</p></article>
+      </div>
+    </section>
+    <section id="contact" class="content">
+      <h2>Request a demonstration</h2>
+      <form id="demo-enquiry">
+        <label for="topic">Enquiry category</label>
+        <select id="topic" name="topic">
+          <option value="analytics_training">Analytics training</option>
+          <option value="seo_audit">SEO audit</option>
+          <option value="measurement_setup">Measurement setup</option>
+        </select>
+        <button class="button" type="submit">Submit demo enquiry</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="note">This is a local training form. It does not send or store an actual enquiry.</p>
+    </section>
+  </main>
+  <footer><p>OGCS training project · Demonstration only</p></footer>
+  <aside id="consent-banner" class="consent" hidden aria-label="Analytics preferences">
+    <p>Allow analytics cookies for this training demonstration? You can reject analytics and still use the site.</p>
+    <div class="actions">
+      <button id="accept-analytics" class="button" type="button">Accept analytics</button>
+      <button id="reject-analytics" class="button secondary" type="button">Reject</button>
+    </div>
+  </aside>
+</body>
+</html>
